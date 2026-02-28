@@ -82,9 +82,3 @@ Example prompts:
 - `read_file` supports PDF and DOCX if valid files are provided.
 - Dummy resume files are included in `sample_data/resumes` for quick demo.
 
-## Deliverables Checklist
-- [x] Source code with documentation
-- [x] `requirements.txt`
-- [x] 5-10 dummy resume files (6 included)
-- [x] `README.md` setup and usage
-- [ ] Demo video (2-3 min) — record and attach separately
