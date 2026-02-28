@@ -1,0 +1,15 @@
+Michael Lee
+Email: michael.lee@example.com
+Phone: +1-555-0103
+
+Summary
+Cloud Engineer experienced in infrastructure automation and platform reliability.
+
+Skills
+AWS, Terraform, Kubernetes, Linux, Bash, Monitoring
+
+Experience
+Cloud Engineer, SkyScale (2020-Present)
+- Built IaC modules for multi-region deployments
+- Managed EKS clusters and autoscaling policies
+- Reduced cloud costs by 18% through rightsizing

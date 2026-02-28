@@ -1,0 +1,15 @@
+Jane Smith
+Email: jane.smith@example.com
+Phone: +1-555-0102
+
+Summary
+Data Analyst focused on BI dashboards and predictive analytics for retail and e-commerce.
+
+Skills
+SQL, Power BI, Tableau, Excel, Python (Pandas), Statistics
+
+Experience
+Data Analyst, RetailPulse (2021-Present)
+- Created weekly KPI dashboards for leadership
+- Built churn prediction model in Python
+- Automated reporting workflows with scheduled pipelines

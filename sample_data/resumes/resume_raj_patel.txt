@@ -1,0 +1,15 @@
+Raj Patel
+Email: raj.patel@example.com
+Phone: +1-555-0105
+
+Summary
+Machine Learning Engineer with experience deploying NLP and recommendation models.
+
+Skills
+Python, PyTorch, Scikit-learn, NLP, MLOps, Docker
+
+Experience
+ML Engineer, IntelliSuggest (2021-Present)
+- Trained recommendation model that improved CTR by 12%
+- Built NLP pipeline for resume classification using Python
+- Deployed model APIs with monitoring and drift alerts

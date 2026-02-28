@@ -1,0 +1,15 @@
+Emily Clark
+Email: emily.clark@example.com
+Phone: +1-555-0104
+
+Summary
+Frontend Developer who builds accessible and high-performance web interfaces.
+
+Skills
+JavaScript, TypeScript, React, Next.js, CSS, Accessibility
+
+Experience
+Frontend Developer, PixelWorks (2019-Present)
+- Built reusable component library used across 4 product teams
+- Improved Lighthouse performance score from 72 to 94
+- Collaborated with UX to implement WCAG-compliant flows

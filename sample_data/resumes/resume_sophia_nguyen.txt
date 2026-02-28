@@ -1,0 +1,15 @@
+Sophia Nguyen
+Email: sophia.nguyen@example.com
+Phone: +1-555-0106
+
+Summary
+QA Automation Engineer specializing in API and UI test automation.
+
+Skills
+Selenium, Playwright, Postman, Python, CI/CD, Test Strategy
+
+Experience
+QA Engineer, VerifyNow (2020-Present)
+- Automated regression suite and reduced manual testing by 50%
+- Added API contract tests for critical workflows
+- Built flaky test detection reports in CI

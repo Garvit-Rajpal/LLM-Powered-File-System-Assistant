@@ -1,0 +1,15 @@
+John Doe
+Email: john.doe@example.com
+Phone: +1-555-0101
+
+Summary
+Software Engineer with 5 years of experience building backend APIs and automation tools.
+
+Skills
+Python, FastAPI, Flask, PostgreSQL, Docker, GitHub Actions
+
+Experience
+Backend Engineer, NovaTech (2022-Present)
+- Built Python microservices for document processing
+- Improved API response time by 35%
+- Led migration from monolith to service-oriented architecture
